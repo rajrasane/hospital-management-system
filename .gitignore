@@ -1,0 +1,10 @@
+build/
+lib/*.jar
+config/database.properties
+config/test-database.properties
+.idea/
+*.iml
+.classpath
+.project
+.settings/
+*.log
