@@ -1,0 +1,5 @@
+# Copy this file to database.properties and enter your local MySQL credentials.
+# Local classroom use only. The database and JVM should use the same local time.
+db.url=jdbc:mysql://localhost:3306/hospital_management?sslMode=DISABLED&allowPublicKeyRetrieval=true&connectionTimeZone=LOCAL&connectTimeout=5000&socketTimeout=10000
+db.user=hms_app
+db.password=CHANGE_ME
